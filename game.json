@@ -1,0 +1,13 @@
+{
+  "repo": "SpecOpsiOS",
+  "revision": "d7347eeea942cdbdec1608d7c8ea72235cb9dcff",
+  "title": "Spec Ops: The Line",
+  "disc": "1",
+  "media": "22D4312F",
+  "files": [
+    {
+      "path": "default.xex",
+      "sha256": "9615cdb648b1c67d8636f5ad4efcd33e6b5fbf808a811da0c3e3e7fe5fac8ec7"
+    }
+  ]
+}
